@@ -1,0 +1,103 @@
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    padding: 20px;
+    text-align: center;
+}
+
+#ciekawostka {
+    background: #333;
+    color: white;
+    padding: 15px;
+    font-size: 18px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#login-form {
+    margin-bottom: 20px;
+}
+
+#login-input {
+    padding: 10px;
+    font-size: 16px;
+    width: 200px;
+    margin-right: 10px;
+    border: 2px solid #ccc;
+}
+
+#zaloguj {
+    padding: 10px 20px;
+    font-size: 16px;
+    background: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#witaj {
+    font-size: 24px;
+    color: green;
+    margin-bottom: 20px;
+    padding: 10px;
+    background: #e8f5e8;
+    border-radius: 5px;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+#szukaj {
+    padding: 10px;
+    font-size: 16px;
+    width: 200px;
+    margin-bottom: 20px;
+    border: 2px solid #ccc;
+}
+
+#kontener {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.karta {
+    display: none;
+    width: 260px;
+    height: 160px;
+    margin: 10px;
+    padding: 15px;
+    border: 2px solid #333;
+    background: white;
+    vertical-align: top;
+    box-sizing: border-box;
+    display: inline-block;
+}
+
+.karta.widoczna {
+    display: inline-block;
+}
+
+.karta h3 {
+    color: red;
+    margin: 0 0 10px 0;
+    font-size: 16px;
+    height: 45px;
+    line-height: 1.3;
+    overflow: hidden;
+}
+
+.karta p {
+    color: #555;
+    margin: 0;
+    height: 85px;
+    line-height: 1.3;
+    overflow: hidden;
+}
